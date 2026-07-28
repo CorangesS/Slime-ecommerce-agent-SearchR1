@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slime-ecommerce-agent-r1"
+version = "0.1.0"
+description = "Desensitized enterprise e-commerce Agent RL example built on slime's Search-R1 customization pattern."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Claude Code" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hermes-agent-debug = "ecommerce_agent_r1.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["ecommerce_agent_r1*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,19 @@
+{
+  "global": {
+    "banned_terms": ["credit card", "ssn", "internal only", "proprietary"]
+  },
+  "categories": {
+    "home-kitchen/bottles": {
+      "required_attributes": ["material", "capacity_ml", "color"],
+      "forbidden_keywords": ["disposable"]
+    },
+    "home-kitchen/kettles": {
+      "required_attributes": ["material", "capacity_ml", "color"],
+      "forbidden_keywords": ["hazardous"]
+    },
+    "travel/containers": {
+      "required_attributes": ["material", "capacity_ml", "color"],
+      "forbidden_keywords": ["flammable"]
+    }
+  }
+}

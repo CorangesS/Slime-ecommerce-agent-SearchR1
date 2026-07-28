@@ -1,0 +1,32 @@
+{
+  "SKU-1001": {
+    "title": "Insulated Water Bottle",
+    "category_id": "home-kitchen/bottles",
+    "brand": "Fable Goods",
+    "attributes": {
+      "material": "stainless steel",
+      "capacity_ml": 750,
+      "color": "silver"
+    }
+  },
+  "SKU-2048": {
+    "title": "Ceramic Pour-Over Kettle",
+    "category_id": "home-kitchen/kettles",
+    "brand": "Northwind Home",
+    "attributes": {
+      "material": "ceramic",
+      "capacity_ml": 900,
+      "color": "white"
+    }
+  },
+  "SKU-3072": {
+    "title": "Packable Travel Mug",
+    "category_id": "travel/containers",
+    "brand": "Atlas Carry",
+    "attributes": {
+      "material": "silicone",
+      "capacity_ml": 450,
+      "color": "navy"
+    }
+  }
+}

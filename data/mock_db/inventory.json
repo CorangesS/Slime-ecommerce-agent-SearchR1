@@ -1,0 +1,5 @@
+{
+  "SKU-1001": {"available": 120, "reserved": 12},
+  "SKU-2048": {"available": 15, "reserved": 2},
+  "SKU-3072": {"available": 0, "reserved": 0}
+}

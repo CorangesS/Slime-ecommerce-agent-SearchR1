@@ -1,0 +1,13 @@
+name: hermes-agent-r1
+model: qwen3-4b
+rollout:
+  batch_size: 2
+  samples_per_prompt: 1
+  max_response_len: 256
+  temperature: 0.2
+data:
+  train: data/train.jsonl
+  eval: data/eval.jsonl
+slime_hooks:
+  generate: ecommerce_agent_r1.generate.generate
+  reward: ecommerce_agent_r1.reward.reward_func
